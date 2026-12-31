@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/Turbin%20Komputasi%20Hijau.html" }
+  ]
+}
